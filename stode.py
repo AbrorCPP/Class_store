@@ -64,14 +64,24 @@ class Main:
             pass
 
     def Print_pro(self):
-        for i in self.baza:
-            if i.title == "Phone":
-                print(f"Title: {i.title}, Price: {i.price}, Name: {i.name}, Year: {i.year}, memory: {i.memory}, Storage: {i.storage}, Screen: {i.screen}")
-            if i.title == "TV":
-                print(f"Title: {i.title}, Price: {i.price}, Name: {i.name}, Year: {i.year}, Lenght: {i.length}, Warranty: {i.warranty}, Screen: {i.screen}")
-            if i.title == "PC":
-                print(f"Title: {i.title}, Price: {i.price}, Name: {i.name}, Year: {i.year}, memory: {i.memory}, Cpu: {i.cpu}, GPU: {i.gpu}")
-
+        b = input(" 1.Print all\n 2.Print by product\n --->: ")
+        if b == "1":
+            for i in self.baza:
+                if i.title == "Phone":
+                    print(f"Title: {i.title}, Price: {i.price}, Name: {i.name}, Year: {i.year}, memory: {i.memory}, Storage: {i.storage}, Screen: {i.screen}")
+                if i.title == "TV":
+                    print(f"Title: {i.title}, Price: {i.price}, Name: {i.name}, Year: {i.year}, Lenght: {i.length}, Warranty: {i.warranty}, Screen: {i.screen}")
+                if i.title == "PC":
+                    print(f"Title: {i.title}, Price: {i.price}, Name: {i.name}, Year: {i.year}, memory: {i.memory}, Cpu: {i.cpu}, GPU: {i.gpu}")
+        elif b == "2":
+            b1 = input("Enter the title: ")
+            for i in self.baza:
+                if i.title == "Phone" and i.title == b1:
+                    print(f"Title: {i.title}, Price: {i.price}, Name: {i.name}, Year: {i.year}, memory: {i.memory}, Storage: {i.storage}, Screen: {i.screen}")
+                if i.title == "TV" and i.title == b1:
+                    print(f"Title: {i.title}, Price: {i.price}, Name: {i.name}, Year: {i.year}, Lenght: {i.length}, Warranty: {i.warranty}, Screen: {i.screen}")
+                if i.title == "PC" and i.title == b1:
+                    print(f"Title: {i.title}, Price: {i.price}, Name: {i.name}, Year: {i.year}, memory: {i.memory}, Cpu: {i.cpu}, GPU: {i.gpu}")
     def edit_pro(self):
         k = input("Enter the product name: ")
         for i in self.baza:
